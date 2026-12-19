@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Prakt15_Gaitov_PR32/Prakt15_Gaitov_PR32.vcxproj" Id="8ddb6984-3c39-47d4-b775-f522fc267d72" />
+  <Project Path="Prakt15_V2_Gaitov_PR32/Prakt15_V2_Gaitov_PR32.vcxproj" Id="9bbd68e9-cedb-4161-92fb-abf13024d855" />
+</Solution>
